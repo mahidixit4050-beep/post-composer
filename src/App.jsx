@@ -34,6 +34,9 @@ const canPublish =
   return (
     <div className="container">
       <h1>Create New Post</h1>
+      <p className="subtitle">
+Create engaging posts for multiple social media platforms effortlessly.
+</p>
 
       <div className="section">
         <h3>Select Platform</h3>
@@ -85,7 +88,9 @@ const canPublish =
           onChange={(e) => setPost(e.target.value)}
         ></textarea>
 
-        <p>Characters : {post.length}</p>
+        <p className="counter">
+  Characters : {post.length}
+</p>
 
 {platforms.length === 0 && (
   <p style={{ color: "orange" }}>
